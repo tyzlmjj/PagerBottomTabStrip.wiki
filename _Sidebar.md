@@ -1,6 +1,7 @@
 ## Version 2
 * [快速构建](https://github.com/tyzlmjj/PagerBottomTabStrip/wiki/V2_%E5%BF%AB%E9%80%9F%E6%9E%84%E5%BB%BA)
 * [自定义扩展](https://github.com/tyzlmjj/PagerBottomTabStrip/wiki/V2_%E8%87%AA%E5%AE%9A%E4%B9%89%E6%89%A9%E5%B1%95)
+* [FAQ](https://github.com/tyzlmjj/PagerBottomTabStrip/wiki/FAQ)
 
 ## Version 1
 * [快速构建](https://github.com/tyzlmjj/PagerBottomTabStrip/wiki/V1_%E5%BF%AB%E9%80%9F%E6%9E%84%E5%BB%BA)
